@@ -17,25 +17,16 @@ I'm a Flutter developer passionate about building cross-platform mobile applicat
 - Interested in building clean and user-friendly mobile interfaces.
 - Always learning and improving my development skills.
 
+
 ## Tech Stack
 
-**Mobile Development**
-- Flutter
-- Dart
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,cpp,python,git,github,androidstudio&theme=dark" />
+</p>
 
-**Backend & Database**
-- Supabase
-- Firebase
-- REST APIs
+**Other Technologies:**
 
-**Programming Languages**
-- C++
-- Python
-
-**Tools**
-- Git
-- GitHub
-- Android Studio
+REST APIs · Provider · Cloud Firestore
 
 
 ## GitHub Stats
