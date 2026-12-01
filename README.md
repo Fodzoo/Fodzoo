@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="./profile-banner.png" width="100%" alt="Fady Hany - Flutter Developer" />
+</p>
+
 # Hi, I'm Fady Hany
 
 ### Flutter Developer | Computer Science Graduate
