@@ -3,11 +3,15 @@
   <img src="./profile-banner.png" width="100%" alt="Fady Hany - Flutter Developer" />
 </p>
 
-# Hi, I'm Fady Hany
+<h1 align="center">Hi, I'm Fady Hany</h1>
 
-### Flutter Developer | Computer Science Graduate
+<h3 align="center">Flutter Developer | Computer Science Graduate</h3>
 
-I'm a Flutter developer passionate about building cross-platform mobile applications using Flutter and Dart.
+<p align="center">
+  Building cross-platform mobile applications with Flutter and Dart.
+</p>
+
+---
 
 ## About Me
 
@@ -17,27 +21,17 @@ I'm a Flutter developer passionate about building cross-platform mobile applicat
 - Interested in building clean and user-friendly mobile interfaces.
 - Always learning and improving my development skills.
 
-
 ## Tech Stack
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,cpp,python,git,github,androidstudio&theme=dark" />
 </p>
 
-**Other Technologies:**
-
-REST APIs · Provider · Cloud Firestore
-
-
-## GitHub Stats
-
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Fodzoo&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fodzoo&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <b>Other Technologies:</b> REST APIs · Provider · Cloud Firestore
 </p>
 
-
-
+---
 
 ## Featured Projects
 
@@ -69,15 +63,36 @@ A modern food ordering application focused on clean UI design and a smooth user 
 
 [View Repository](https://github.com/Fodzoo/Burgero)
 
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Fodzoo&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fodzoo&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
 ---
 
+## Connect With Me
+
+<p align="center">
+  <a href="https://github.com/Fodzoo">
+    <img src="https://img.shields.io/badge/GitHub-Fodzoo-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="mailto:fadod207@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  Thanks for visiting my profile!
+</p>
 
 ## Contribution Activity
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Fodzoo/Fodzoo/output/github-snake.svg" alt="GitHub Contribution Snake Animation" />
 </p>
-
-
-Thanks for visiting my profile!
