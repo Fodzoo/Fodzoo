@@ -70,7 +70,14 @@ A modern food ordering application focused on clean UI design and a smooth user 
 [View Repository](https://github.com/Fodzoo/Burgero)
 
 
-
 ---
+
+
+## Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Fodzoo/Fodzoo/output/github-snake.svg" alt="GitHub Contribution Snake Animation" />
+</p>
+
 
 Thanks for visiting my profile!
