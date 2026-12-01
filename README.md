@@ -41,23 +41,35 @@ REST APIs · Provider · Cloud Firestore
 
 ## Featured Projects
 
-### Etkalem
-A Flutter chat application with Firebase Authentication, Cloud Firestore, and Provider.
+### Etkalem — Chat Application
+
+A real-time chat application built with Flutter, featuring user authentication, messaging, and dark mode support.
+
+**Tech:** Flutter · Dart · Firebase Auth · Cloud Firestore · Provider
 
 [View Repository](https://github.com/Fodzoo/Etkalem)
 
-### Burgero
-A Flutter food ordering application focused on modern UI design.
+---
+
+### Salamty — Healthcare Application
+
+A healthcare mobile application designed to help users manage their health and access healthcare services.
+
+**Tech:** Flutter · Dart · Supabase · REST APIs
+
+[View Repository](https://github.com/Fodzoo/Salamty)
+
+---
+
+### Burgero — Food Ordering Application
+
+A modern food ordering application focused on clean UI design and a smooth user experience.
+
+**Tech:** Flutter · Dart
 
 [View Repository](https://github.com/Fodzoo/Burgero)
 
-### Salamty
-A healthcare mobile application built with Flutter and Supabase.
 
-## Connect With Me
-
-- GitHub: [@Fodzoo](https://github.com/Fodzoo)
-- Email: fadod207@gmail.com
 
 ---
 
