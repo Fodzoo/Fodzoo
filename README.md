@@ -2,7 +2,7 @@
   <img src="./profile-banner.png" width="100%" alt="Fady Hany - Flutter Developer" />
 </p>
 
-<h1 align="center">Hi, I'm Fady Hany</h1>
+<h1 align="center">Hi, I'm Fady Hany <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="waving hand" /></h1>
 
 <h3 align="center">Flutter Developer | Computer Science Graduate</h3>
 
