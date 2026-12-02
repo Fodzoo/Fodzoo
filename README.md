@@ -7,7 +7,7 @@
 <h3 align="center">Flutter Developer | Computer Science Graduate</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&pause=2000&color=A0A0A0&center=true&vCenter=true&width=500&lines=Flutter+Developer+%7C+AI+Healthcare+Apps" alt="Typing SVG" />
+  Building cross-platform mobile applications with Flutter and Dart.
 </p>
 
 ---
