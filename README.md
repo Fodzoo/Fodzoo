@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=2000&color=2CA5E0&center=true&vCenter=true&width=600&height=60&lines=Hi,+I'm+Fady+Hany" alt="Hi, I'm Fady Hany" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=1500&pause=1000&color=2CA5E0&center=true&vCenter=true&width=600&height=60&lines=Hi,+I'm+Fady+Hany" alt="Hi, I'm Fady Hany" />
 </p>
 
 <h3 align="center">Flutter Developer | Computer Science Graduate</h3>
