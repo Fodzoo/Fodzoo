@@ -1,10 +1,16 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Fady%20Hany&fontSize=60&animation=fadeIn&fontAlignY=35" width="100%" />
+
 <p align="center">
   <img src="./profile-banner.png" width="100%" alt="Fady Hany - Flutter Developer" />
 </p>
 
-<h1 align="center">Hi, I'm Fady Hany</h1>
+<h1 align="center">Hi, I'm Fady Hany <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="waving hand" /></h1>
 
 <h3 align="center">Flutter Developer | Computer Science Graduate</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2CA5E0&center=true&vCenter=true&width=600&lines=Flutter+Developer;Building+AI-Powered+Healthcare+Apps;Clean+Architecture+%7C+Firebase+%7C+Supabase" alt="Typing SVG" />
+</p>
 
 <p align="center">
   Building cross-platform mobile applications with Flutter and Dart.
@@ -95,3 +101,5 @@ A modern food ordering application focused on clean UI design and a smooth user 
 <p align="center">
   Thanks for visiting my profile!
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" />
