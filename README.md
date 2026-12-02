@@ -34,45 +34,40 @@
 
 ## Featured Projects
 
-### Etkalem — Chat Application
-
-<p align="center">
-  <img src="./etkalem.jpg" width="80%" alt="Etkalem screenshot" />
-</p>
-
-A real-time chat application built with Flutter, featuring user authentication, messaging, and dark mode support.
-
-**Tech:** Flutter · Dart · Firebase Auth · Cloud Firestore · Provider
-
-[View Repository](https://github.com/Fodzoo/Etkalem)
-
----
-
-### Salamty — Healthcare Application
-
-<p align="center">
-  <img src="./salamty.jpg" width="80%" alt="Salamty screenshot" />
-</p>
-
-A healthcare mobile application designed to help users manage their health and access healthcare services.
-
-**Tech:** Flutter · Dart · Supabase · REST APIs
-
-[View Repository](https://github.com/Fodzoo/Salamty)
-
----
-
-### Burgero — Food Ordering Application
-
-<p align="center">
-  <img src="./burgero.jpg" width="80%" alt="Burgero screenshot" />
-</p>
-
-A modern food ordering application focused on clean UI design and a smooth user experience.
-
-**Tech:** Flutter · Dart
-
-[View Repository](https://github.com/Fodzoo/Burgero)
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/Fodzoo/Etkalem">
+        <img src="./etkalem.jpg" width="200" alt="Etkalem" />
+      </a>
+      <h3>Etkalem</h3>
+      <p><b>Real-Time Chat App</b></p>
+      <p>Authentication, real-time messaging, and dark mode support.</p>
+      <p><sub>Flutter · Dart · Firebase · Provider</sub></p>
+      <a href="https://github.com/Fodzoo/Etkalem">View Repository</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Fodzoo/Salamty">
+        <img src="./salamty.jpg" width="200" alt="Salamty" />
+      </a>
+      <h3>Salamty</h3>
+      <p><b>Healthcare App</b></p>
+      <p>Helps users manage their health and access healthcare services.</p>
+      <p><sub>Flutter · Dart · Supabase · REST APIs</sub></p>
+      <a href="https://github.com/Fodzoo/Salamty">View Repository</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Fodzoo/Burgero">
+        <img src="./burgero.jpg" width="200" alt="Burgero" />
+      </a>
+      <h3>Burgero</h3>
+      <p><b>Food Ordering App</b></p>
+      <p>Clean UI design with a smooth ordering experience.</p>
+      <p><sub>Flutter · Dart</sub></p>
+      <a href="https://github.com/Fodzoo/Burgero">View Repository</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
