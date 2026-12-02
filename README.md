@@ -7,10 +7,7 @@
 <h3 align="center">Flutter Developer | Computer Science Graduate</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&pause=2000&color=A0A0A0&center=true&vCenter=true&width=500&lines=Flutter+Developer+%7C+AI+Healthcare+Apps" alt="Typing SVG" />
 </p>
 
 ---
