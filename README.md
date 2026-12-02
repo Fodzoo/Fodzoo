@@ -44,7 +44,9 @@
       <p><b>Real-Time Chat App</b></p>
       <p>Authentication, real-time messaging, and dark mode support.</p>
       <p><sub>Flutter · Dart · Firebase · Provider</sub></p>
-      <a href="https://github.com/Fodzoo/Etkalem">View Repository</a>
+      <a href="https://github.com/Fodzoo/Etkalem">
+        <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+      </a>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/Fodzoo/Salamty">
@@ -54,7 +56,9 @@
       <p><b>Healthcare App</b></p>
       <p>Helps users manage their health and access healthcare services.</p>
       <p><sub>Flutter · Dart · Supabase · REST APIs</sub></p>
-      <a href="https://github.com/Fodzoo/Salamty">View Repository</a>
+      <a href="https://github.com/Fodzoo/Salamty">
+        <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+      </a>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/Fodzoo/Burgero">
@@ -64,7 +68,9 @@
       <p><b>Food Ordering App</b></p>
       <p>Clean UI design with a smooth ordering experience.</p>
       <p><sub>Flutter · Dart</sub></p>
-      <a href="https://github.com/Fodzoo/Burgero">View Repository</a>
+      <a href="https://github.com/Fodzoo/Burgero">
+        <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+      </a>
     </td>
   </tr>
 </table>
