@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="./profile-banner.png" width="100%" alt="Fady Hany - Flutter Developer" />
 </p>
@@ -72,6 +71,12 @@ A modern food ordering application focused on clean UI design and a smooth user 
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fodzoo&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
+## Contribution Activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Fodzoo/Fodzoo/output/github-snake.svg" alt="GitHub Contribution Snake Animation" />
+</p>
+
 ---
 
 ## Connect With Me
@@ -89,10 +94,4 @@ A modern food ordering application focused on clean UI design and a smooth user 
 
 <p align="center">
   Thanks for visiting my profile!
-</p>
-
-## Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Fodzoo/Fodzoo/output/github-snake.svg" alt="GitHub Contribution Snake Animation" />
 </p>
