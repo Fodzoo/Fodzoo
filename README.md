@@ -36,6 +36,10 @@
 
 ### Etkalem — Chat Application
 
+<p align="center">
+  <img src="./etkalem.jpg" width="80%" alt="Etkalem screenshot" />
+</p>
+
 A real-time chat application built with Flutter, featuring user authentication, messaging, and dark mode support.
 
 **Tech:** Flutter · Dart · Firebase Auth · Cloud Firestore · Provider
@@ -46,6 +50,10 @@ A real-time chat application built with Flutter, featuring user authentication, 
 
 ### Salamty — Healthcare Application
 
+<p align="center">
+  <img src="./salamty.jpg" width="80%" alt="Salamty screenshot" />
+</p>
+
 A healthcare mobile application designed to help users manage their health and access healthcare services.
 
 **Tech:** Flutter · Dart · Supabase · REST APIs
@@ -55,6 +63,10 @@ A healthcare mobile application designed to help users manage their health and a
 ---
 
 ### Burgero — Food Ordering Application
+
+<p align="center">
+  <img src="./burgero.jpg" width="80%" alt="Burgero screenshot" />
+</p>
 
 A modern food ordering application focused on clean UI design and a smooth user experience.
 
